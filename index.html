@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sharath Maddula | Manufacturing Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"/>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+/* 🌈 Background */
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* Animated dots */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(0,123,255,0.08) 10%, transparent 11%),
+              radial-gradient(circle, rgba(0,255,150,0.08) 10%, transparent 11%);
+  background-size: 80px 80px;
+  animation: moveBg 60s linear infinite;
+  z-index: -1;
+}
+
+@keyframes moveBg {
+  from {
+    background-position: 0 0, 0 0;
+  }
+  to {
+    background-position: 1000px 1000px, -1000px -1000px;
+  }
+}
+
+/* Navbar */
+nav {
+  position: sticky;
+  top: 0;
+  background: white;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #007acc;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #005c99;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #007acc;
+}
+
+.contact {
+  margin-top: 1rem;
+  color: #444;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+  border-bottom: 2px solid #007acc;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  color: #007acc;
+}
+
+h3 {
+  margin-top: 1rem;
+  color: #004f7c;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+li {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+p {
+  line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#summary">Summary</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#education">Education</a>
+</nav>
+
+<header>
+<h1>Sharath Maddula</h1>
+<div class="contact">
+📍 Texas, USA | 📞 832-966-6447 <br/>
+📧 sharathmaddula12@gmail.com <br/>
+🔗 <a href="https://www.linkedin.com/in/maddulasharath/" target="_blank">LinkedIn</a>
+</div>
+</header>
+
+<section id="summary">
+<h2>Professional Summary</h2>
+<p>
+Manufacturing Engineer with 5+ years of experience in automotive design, specializing in drivetrain systems and ECUs.
+Strong expertise in CAD modeling, FEA analysis, and thermal simulations. Proven ability to improve manufacturability,
+reduce costs, and enhance system performance using DFM and DFA principles.
+</p>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<ul>
+<li>CAD Tools: CATIA, AutoCAD, SolidWorks, NX, Creo</li>
+<li>Simulation: ANSYS, Fluent, COMSOL, MATLAB</li>
+<li>Techniques: FEA, CFD, DFM, DFA, Lean Manufacturing</li>
+<li>PLM Tools: Teamcenter</li>
+<li>Tools: MS Office Suite (Excel, PowerPoint)</li>
+<li>Soft Skills: Problem-solving, teamwork, stakeholder management</li>
+</ul>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<h3>Manufacturing Engineer – GE (2024–Present)</h3>
+<ul>
+<li>Led ECU design reducing size by 15% and improving thermal performance by 20%</li>
+<li>Achieved 99.8% production yield through precise CAD alignment</li>
+<li>Reduced assembly time by 8% using GD&T analysis</li>
+<li>Improved heat dissipation by 25% using ANSYS simulations</li>
+<li>Saved $1.2M annually by implementing DFM principles</li>
+</ul>
+
+<h3>Mechanical Design Engineer – Ashok Leyland (2019–2023)</h3>
+<ul>
+<li>Designed chassis systems using CATIA V5</li>
+<li>Created detailed 2D drawings with GD&T and BOMs</li>
+<li>Performed DFM/DFA reviews to improve manufacturability</li>
+<li>Collaborated with production and tooling teams</li>
+<li>Optimized sheet metal usage reducing material waste</li>
+</ul>
+
+<h3>Design Engineer – JBM Group</h3>
+<ul>
+<li>Designed press tools and fixtures</li>
+<li>Performed trim and formability analysis</li>
+<li>Supported tool validation and production readiness</li>
+</ul>
+
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<ul>
+<li>MS Engineering Management – University of Houston Clear Lake</li>
+<li>Bachelor of Mechanical Engineering – Malla Reddy College</li>
+</ul>
+</section>
+
+</body>
+</html>
