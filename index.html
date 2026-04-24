@@ -15,57 +15,68 @@
   scroll-behavior: smooth;
 }
 
-/* 🌈 Background */
+/* 🌊 NEW ANIMATED BACKGROUND */
 body {
   font-family: "Inter", sans-serif;
-  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
   color: #222;
   overflow-x: hidden;
+  background: linear-gradient(120deg, #e0f2fe, #f0f9ff);
 }
 
-/* Animated dots */
-body::before {
+/* Floating wave blobs */
+body::before,
+body::after {
   content: "";
   position: fixed;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(circle, rgba(0,123,255,0.08) 10%, transparent 11%),
-              radial-gradient(circle, rgba(0,255,150,0.08) 10%, transparent 11%);
-  background-size: 80px 80px;
-  animation: moveBg 60s linear infinite;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.4;
   z-index: -1;
 }
 
-@keyframes moveBg {
-  from {
-    background-position: 0 0, 0 0;
-  }
-  to {
-    background-position: 1000px 1000px, -1000px -1000px;
-  }
+body::before {
+  background: #38bdf8;
+  top: -100px;
+  left: -100px;
+  animation: float1 12s ease-in-out infinite;
+}
+
+body::after {
+  background: #818cf8;
+  bottom: -150px;
+  right: -100px;
+  animation: float2 15s ease-in-out infinite;
+}
+
+@keyframes float1 {
+  0%, 100% { transform: translate(0,0); }
+  50% { transform: translate(100px, 80px); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translate(0,0); }
+  50% { transform: translate(-120px, -60px); }
 }
 
 /* Navbar */
 nav {
   position: sticky;
   top: 0;
-  background: white;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
   display: flex;
   justify-content: center;
   padding: 1rem;
   box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-  z-index: 1000;
 }
 
 nav a {
   margin: 0 1rem;
   text-decoration: none;
-  color: #007acc;
+  color: #0369a1;
   font-weight: bold;
-}
-
-nav a:hover {
-  color: #005c99;
 }
 
 /* Header */
@@ -75,35 +86,34 @@ header {
 }
 
 header h1 {
-  font-size: 2.5rem;
-  color: #007acc;
+  font-size: 2.7rem;
+  color: #0369a1;
 }
 
 .contact {
   margin-top: 1rem;
-  color: #444;
 }
 
 /* Sections */
 section {
-  max-width: 900px;
+  max-width: 950px;
   margin: 2rem auto;
   padding: 1.5rem;
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  background: rgba(255,255,255,0.9);
+  border-radius: 14px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
 }
 
 h2 {
-  border-bottom: 2px solid #007acc;
+  border-bottom: 2px solid #0ea5e9;
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
-  color: #007acc;
+  color: #0284c7;
 }
 
 h3 {
   margin-top: 1rem;
-  color: #004f7c;
+  color: #075985;
 }
 
 ul {
@@ -142,50 +152,64 @@ p {
 <section id="summary">
 <h2>Professional Summary</h2>
 <p>
-Manufacturing Engineer with 5+ years of experience in automotive design, specializing in drivetrain systems and ECUs.
-Strong expertise in CAD modeling, FEA analysis, and thermal simulations. Proven ability to improve manufacturability,
-reduce costs, and enhance system performance using DFM and DFA principles.
+Manufacturing Engineer with 5 years of experience in automotive design, specializing in drivetrain systems and ECUs. 
+Skilled in CAD modeling, FEA, CFD, and thermal simulations to improve manufacturability and performance. 
+Strong expertise in DFM, DFA, and Lean Manufacturing to reduce cost and optimize production efficiency.
 </p>
 </section>
 
 <section id="skills">
 <h2>Technical Skills</h2>
 <ul>
-<li>CAD Tools: CATIA, AutoCAD, SolidWorks, NX, Creo</li>
-<li>Simulation: ANSYS, Fluent, COMSOL, MATLAB</li>
-<li>Techniques: FEA, CFD, DFM, DFA, Lean Manufacturing</li>
-<li>PLM Tools: Teamcenter</li>
-<li>Tools: MS Office Suite (Excel, PowerPoint)</li>
-<li>Soft Skills: Problem-solving, teamwork, stakeholder management</li>
+<li><strong>CAD/CAE Tools:</strong> CATIA, AutoCAD, NX, Creo, SolidWorks, Autodesk Inventor, Fusion 360</li>
+<li><strong>Simulation:</strong> ANSYS, Fluent, COMSOL, MATLAB</li>
+<li><strong>Techniques:</strong> FEA, CFD, DFM, DFA, Lean Manufacturing, PLM</li>
+<li><strong>Analysis:</strong> GD&T, Value Stream Mapping, Thermal Analysis</li>
+<li><strong>Tools:</strong> Teamcenter, MS Office (Excel, PowerPoint)</li>
+<li><strong>Soft Skills:</strong> Problem-solving, teamwork, stakeholder management</li>
 </ul>
 </section>
 
 <section id="experience">
 <h2>Experience</h2>
 
-<h3>Manufacturing Engineer – GE (2024–Present)</h3>
+<h3>Manufacturing Engineer – GE, Texas (2024–Present)</h3>
 <ul>
-<li>Led ECU design reducing size by 15% and improving thermal performance by 20%</li>
+<li>Designed next-gen ECU reducing size by 15% and improving thermal performance by 20%</li>
 <li>Achieved 99.8% production yield through precise CAD alignment</li>
 <li>Reduced assembly time by 8% using GD&T analysis</li>
 <li>Improved heat dissipation by 25% using ANSYS simulations</li>
+<li>Reduced production cycle time by 18% using value stream analysis</li>
 <li>Saved $1.2M annually by implementing DFM principles</li>
+<li>Optimized ECU housing to withstand 50G shock loads while reducing weight</li>
+<li>Used MATLAB for performance optimization improving output by 18%</li>
 </ul>
 
 <h3>Mechanical Design Engineer – Ashok Leyland (2019–2023)</h3>
 <ul>
-<li>Designed chassis systems using CATIA V5</li>
-<li>Created detailed 2D drawings with GD&T and BOMs</li>
+<li>Designed chassis frames, cross members, and mounting brackets using CATIA V5</li>
+<li>Created 2D drawings with GD&T and BOMs</li>
 <li>Performed DFM/DFA reviews to improve manufacturability</li>
-<li>Collaborated with production and tooling teams</li>
 <li>Optimized sheet metal usage reducing material waste</li>
+<li>Collaborated with production, tooling, and suppliers</li>
+<li>Conducted formability and feasibility analysis</li>
+<li>Implemented engineering changes for improved assembly alignment</li>
 </ul>
 
 <h3>Design Engineer – JBM Group</h3>
 <ul>
-<li>Designed press tools and fixtures</li>
-<li>Performed trim and formability analysis</li>
-<li>Supported tool validation and production readiness</li>
+<li>Designed press tools, jigs, and fixtures</li>
+<li>Performed trim line and die analysis</li>
+<li>Optimized material nesting for cost reduction</li>
+<li>Supported tool validation and mass production readiness</li>
+</ul>
+
+<h3>Mechanical Design Engineer – Avinash Industries</h3>
+<ul>
+<li>Designed stainless steel kitchen components and gas stove assemblies</li>
+<li>Created detailed production drawings</li>
+<li>Optimized material thickness and manufacturing cost</li>
+<li>Designed forming dies and press tools for production</li>
 </ul>
 
 </section>
@@ -193,8 +217,8 @@ reduce costs, and enhance system performance using DFM and DFA principles.
 <section id="education">
 <h2>Education</h2>
 <ul>
-<li>MS Engineering Management – University of Houston Clear Lake</li>
-<li>Bachelor of Mechanical Engineering – Malla Reddy College</li>
+<li>MS Engineering Management – University of Houston Clear Lake, Texas</li>
+<li>Bachelor of Mechanical Engineering – Malla Reddy College, India</li>
 </ul>
 </section>
 
